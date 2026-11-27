@@ -57,6 +57,4 @@ I’m looking for opportunities to grow as a .NET developer, contribute to real 
 
 ## GitHub Stats
 
-![Artem's GitHub stats](https://github-readme-stats.vercel.app/api?username=aemuw&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aemuw&layout=compact&theme=tokyonight&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aemuw&layout=compact&theme=default&hide_border=true)
