@@ -4,8 +4,6 @@ C# / .NET developer from Ukraine, building backend services, desktop apps, web i
 
 I enjoy turning ideas into complete projects: from data models and APIs to responsive UI, game mechanics, and testing. I also explore AI-assisted development and AI-powered product ideas.
 
-[![Profile views](https://komarev.com/ghpvc/?username=aemuw&color=blueviolet&style=flat)](https://github.com/aemuw)
-
 ## What I Work With
 
 ### Backend & Data
